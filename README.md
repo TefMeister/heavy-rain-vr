@@ -1,5 +1,11 @@
 # heavy-rain-vr
 
+> ### ⏸️ Paused (2026-12-12)
+>
+> **A VR mod for Heavy Rain is being made by adore11s** ([article](https://mixed-news.com/en/heavy-rain-first-person-vr-mod-openxr-pc/)).
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Heavy Rain** (2010; PC 2019), a flat-to-VR modding project. Started 2026-09-15.
 
 | Folder | What lives here |
